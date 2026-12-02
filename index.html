@@ -44,7 +44,64 @@
 .career-form-panel .notice{font-size:12px;line-height:1.7;color:#52635a;margin:0}
 @media(max-width:760px){.career-intro,.career-form-layout{grid-template-columns:1fr;gap:25px}.career-form-heading{position:static}.career-values{grid-template-columns:1fr}.career-hero{min-height:390px}.career-hero .container{padding:70px 22px}}
 @media(max-width:560px){.career-points{grid-template-columns:1fr 1fr}.career-point{padding:16px;min-height:155px}.career-form-panel{padding:20px 16px}.career-form-panel .formgrid{grid-template-columns:1fr}.career-form-panel .formgrid .full{grid-column:auto}.career-form-panel .formgrid label.full{grid-column:auto}.career-form-panel .formgrid .full .btn{width:100%}}
-</style></head>
+</style><link rel="icon" type="image/png" href="/img/logo.png">
+<link rel="apple-touch-icon" href="/img/logo.png">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CNK İnşaat">
+<meta name="twitter:card" content="summary">
+<script>
+(function(){
+  var base="https://www.cnkinsaat.com.tr";
+  var path=location.pathname.replace(/\\/$/,"")||"/";
+  var pages={
+    "/":{title:"CNK İnşaat | Konya İnşaat ve Konut Projeleri",description:"CNK İnşaat, 1998'den beri Konya'da konut, ticari yapı ve anahtar teslim inşaat projeleri gerçekleştiriyor. Projelerimizi keşfedin, bizimle iletişime geçin."},
+    "/hakkimizda":{title:"Hakkımızda | CNK İnşaat Konya",description:"CNK İnşaat'ın 1998'den bu yana Konya'daki kurumsal geçmişini, mühendislik anlayışını, hizmetlerini ve kalite yaklaşımını tanıyın."},
+    "/projeler":{title:"Konya İnşaat Projeleri | CNK İnşaat",description:"CNK İnşaat'ın Konya'daki devam eden ve tamamlanan konut, ticari yapı ve taahhüt projelerini inceleyin."},
+    "/projeler/devam-eden":{title:"Devam Eden Projeler | CNK İnşaat",description:"CNK İnşaat'ın Konya'da yapımı devam eden konut ve ticari yapı projelerini, konum ve proje detaylarıyla keşfedin."},
+    "/projeler/tamamlanan":{title:"Tamamlanan Projeler | CNK İnşaat",description:"CNK İnşaat tarafından tamamlanan konut ve ticari yapı projelerini inceleyin. Geçmiş işlerimizi ve proje deneyimimizi keşfedin."},
+    "/galeri":{title:"İnşaat Projeleri Fotoğraf ve Video Galerisi | CNK İnşaat",description:"CNK İnşaat projelerinden fotoğrafları ve videoları inceleyin; yapıların mimarisini, uygulama detaylarını ve yaşam alanlarını keşfedin."},
+    "/e-katalog":{title:"E-Katalog | CNK İnşaat",description:"CNK İnşaat'ın kurumsal bilgilerini, hizmetlerini ve projelerini dijital kataloglarında keşfedin."},
+    "/iletisim":{title:"İletişim | CNK İnşaat Konya",description:"CNK İnşaat ile iletişime geçin. Araplar Mahallesi Fetih Caddesi, Karatay, Konya. Telefon: 0332 322 50 20."},
+    "/kariyer":{title:"Kariyer ve İş Başvurusu | CNK İnşaat",description:"CNK İnşaat ekibine katılın. Kariyer fırsatlarını inceleyin ve iş başvurunuzu çevrim içi olarak iletin."},
+    "/proje-haritasi":{title:"Proje Haritası | CNK İnşaat Konya",description:"CNK İnşaat'ın Konya ve çevresindeki proje konumlarını proje haritası üzerinden keşfedin."}
+  };
+  var item=pages[path]|| (path.indexOf("/projeler/")===0?{title:"Proje Detayları | CNK İnşaat",description:"CNK İnşaat'ın proje detaylarını, konumunu ve uygulama bilgilerini inceleyin."}:null);
+  if(!item)return;
+  document.title=item.title;
+  function setMeta(name,value,attr){var el=document.querySelector('meta['+(attr||'name')+'="'+name+'"]');if(!el){el=document.createElement("meta");el.setAttribute(attr||"name",name);document.head.appendChild(el)}el.setAttribute("content",value)}
+  setMeta("description",item.description);
+  setMeta("og:title",item.title,"property");setMeta("og:description",item.description,"property");setMeta("og:url",base+path,"property");
+  setMeta("twitter:title",item.title);setMeta("twitter:description",item.description);
+  var canonical=document.querySelector('link[rel="canonical"]');if(!canonical){canonical=document.createElement("link");canonical.rel="canonical";document.head.appendChild(canonical)}canonical.href=base+path;
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"GeneralContractor",
+  "name":"CNK İnşaat",
+  "url":"https://www.cnkinsaat.com.tr/",
+  "logo":"https://www.cnkinsaat.com.tr/img/logo.png",
+  "image":"https://www.cnkinsaat.com.tr/img/logo.png",
+  "description":"1998'den beri Konya'da konut, ticari yapı ve anahtar teslim inşaat projeleri.",
+  "telephone":"+90 332 322 50 20",
+  "email":"cnkcankurtyapi@gmail.com",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Araplar Mahallesi Fetih Caddesi No:30/C",
+    "addressLocality":"Karatay",
+    "addressRegion":"Konya",
+    "addressCountry":"TR"
+  },
+  "foundingDate":"1998",
+  "sameAs":[
+    "https://www.facebook.com/CnkCankurtYapi",
+    "https://www.youtube.com/@cnkcankurt"
+  ]
+}
+</script>
+</head>
 <body>
 <div class="topbar"><span>1998'DEN BERİ &nbsp; / &nbsp; KONYA</span><span><a href="tel:03323225020">☎ 0332 322 50 20</a> &nbsp; · &nbsp; <a href="mailto:cnkcankurtyapi@gmail.com">✉ cnkcankurtyapi@gmail.com</a> &nbsp; 🇹🇷</span></div>
 <div class="navwrap"><nav class="nav"><a class="brand" href="/"><img src="https://framerusercontent.com/screenshots/on-demand/bae9bc7d-20f5-4ac5-9055-1fb7cb6e6000.jpg" alt="CNK İnşaat logosu"><span>CNK <em>İNŞAAT</em></span><small>SAĞLAM TEMELLER · GÜÇLÜ YARINLAR</small></a><div class="links"><a href="/">ANASAYFA</a><a href="/hakkimizda">HAKKIMIZDA</a><div class="navdrop"><a href="/projeler">PROJELERİMİZ <span>⌄</span></a><div class="navdrop-menu"><a href="/projeler/devam-eden">Devam Eden Projeler</a><a href="/projeler/tamamlanan">Tamamlanan Projeler</a></div></div><a href="/proje-haritasi">PROJE HARİTASI</a><a href="/galeri">GALERİ</a><a href="/e-katalog">E-KATALOG</a><a href="/iletisim">İLETİŞİM</a><a href="/kariyer">KARİYER</a></div><button class="menuBtn" id="menuBtn" aria-label="Menüyü aç">☰</button><div class="mobilemenu" id="mobilemenu"><a href="/">Anasayfa</a><a href="/hakkimizda">Hakkımızda</a><a href="/projeler">Projelerimiz</a><a href="/projeler/devam-eden">Devam Eden Projeler</a><a href="/projeler/tamamlanan">Tamamlanan Projeler</a><a href="/proje-haritasi">Proje Haritası</a><a href="/galeri">Galeri</a><a href="/e-katalog">E-Katalog</a><a href="/iletisim">İletişim</a><a href="/kariyer">Kariyer</a><a href="#" id="mobileSearch">⌕ Ara</a></div></nav></div>
